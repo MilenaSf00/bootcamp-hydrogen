@@ -1,0 +1,40 @@
+:root {
+    --color-primary: #1a73e8;    /* Azul principal */
+    --color-secondary: #34a853;  /* Verde destaque */
+    --color-dark: #2d3748;       /* Escuro para texto */
+    --color-light: #f7fafc;      /* Background claro */
+    --color-gray: #e5e7eb;       /* Bordas e separadores */
+  }
+  
+  .home, .about-page {
+    font-family: sans-serif;
+    color: var(--color-dark);
+  }
+  
+  .hero-banner {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-dark));
+    color: white;
+    padding: 4rem 2rem;
+    text-align: center;
+  }
+  
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 2rem;
+    padding: 2rem;
+  }
+  
+  .product-card {
+    border: 1px solid var(--color-gray);
+    padding: 1rem;
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  .product-card__badge {
+    background: var(--color-secondary);
+    color: white;
+    padding: 0.2rem 0.5rem;
+    font-size: 0.8rem;
+  }

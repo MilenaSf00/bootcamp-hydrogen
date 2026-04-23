@@ -1,4 +1,5 @@
 import {Analytics, getShopAnalytics, useNonce} from '@shopify/hydrogen';
+import bootcampStyles from './styles/bootcamp.css?url';
 import {
   Outlet,
   useRouteError,
@@ -50,6 +51,8 @@ export function links() {
       rel: 'preconnect',
       href: 'https://cdn.shopify.com',
     },
+    {rel: 'stylesheet', href: bootcampStyles}, // [cite: 332]
+    ,
     {
       rel: 'preconnect',
       href: 'https://shop.app',
